@@ -6,5 +6,5 @@ venv/
 env/
 .DS_Store
 Thumbs.db
-Retail_Sales_Analysis\tableau\Retail_Sales_Dashboard.zip
-Retail_Sales_Analysis\reports\Retail_Sales_Profitability_Report.docx
+tableau/Retail_Sales_Dashboard.zip
+reports/Retail_Sales_Profitability_Report.docx
