@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.DS_Store
+Thumbs.db
+Retail_Sales_Analysis\tableau\Retail_Sales_Dashboard.zip
+Retail_Sales_Analysis\reports\Retail_Sales_Profitability_Report.docx
